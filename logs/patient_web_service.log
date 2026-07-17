@@ -1,0 +1,60 @@
+2026-07-17T15:07:33.850+07:00  INFO 28544 --- [patient_systems] [restartedMain] r.d.p.PatientSystemsApplication          : Starting PatientSystemsApplication using Java 21.0.7 with PID 28544 (D:\Downloads\patient_systems\build\classes\java\main started by Nguyễn Việt Dương in D:\Downloads\patient_systems)
+2026-07-17T15:07:33.852+07:00  INFO 28544 --- [patient_systems] [restartedMain] r.d.p.PatientSystemsApplication          : No active profile set, falling back to 1 default profile: "default"
+2026-07-17T15:07:33.884+07:00  INFO 28544 --- [patient_systems] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-07-17T15:07:33.885+07:00  INFO 28544 --- [patient_systems] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-07-17T15:07:34.289+07:00  INFO 28544 --- [patient_systems] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-07-17T15:07:34.324+07:00  INFO 28544 --- [patient_systems] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 28 ms. Found 1 JPA repository interface.
+2026-07-17T15:07:34.628+07:00  INFO 28544 --- [patient_systems] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-07-17T15:07:34.638+07:00  INFO 28544 --- [patient_systems] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-07-17T15:07:34.638+07:00  INFO 28544 --- [patient_systems] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.22]
+2026-07-17T15:07:34.664+07:00  INFO 28544 --- [patient_systems] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 779 ms
+2026-07-17T15:07:34.774+07:00  INFO 28544 --- [patient_systems] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-07-17T15:07:34.809+07:00  INFO 28544 --- [patient_systems] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.1.Final
+2026-07-17T15:07:35.089+07:00  INFO 28544 --- [patient_systems] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-07-17T15:07:35.110+07:00  INFO 28544 --- [patient_systems] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-07-17T15:07:35.219+07:00  INFO 28544 --- [patient_systems] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@2528d696
+2026-07-17T15:07:35.220+07:00  INFO 28544 --- [patient_systems] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-07-17T15:07:35.273+07:00  INFO 28544 --- [patient_systems] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/patients]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 18.3
+	Default catalog/schema: patients/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-07-17T15:07:35.834+07:00  INFO 28544 --- [patient_systems] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-07-17T15:07:35.894+07:00  INFO 28544 --- [patient_systems] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-07-17T15:07:35.944+07:00  INFO 28544 --- [patient_systems] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-07-17T15:07:36.023+07:00  WARN 28544 --- [patient_systems] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-07-17T15:07:36.249+07:00  INFO 28544 --- [patient_systems] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-07-17T15:07:36.254+07:00  INFO 28544 --- [patient_systems] [restartedMain] r.d.p.PatientSystemsApplication          : Started PatientSystemsApplication in 2.699 seconds (process running for 3.167)
+2026-07-17T15:07:49.182+07:00  INFO 28544 --- [patient_systems] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-07-17T15:07:49.182+07:00  INFO 28544 --- [patient_systems] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-07-17T15:07:49.182+07:00  INFO 28544 --- [patient_systems] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+2026-07-17T15:07:49.363+07:00  INFO 28544 --- [patient_systems] [http-nio-8080-exec-1] r.d.p.service.PatientService             : Đã nhận bệnh nhân: Tran Thi B
+2026-07-17T15:07:49.363+07:00  WARN 28544 --- [patient_systems] [http-nio-8080-exec-1] r.d.p.service.PatientService             : Tuổi bệnh nhân quá cao: 130
+2026-07-17T15:07:49.418+07:00 DEBUG 28544 --- [patient_systems] [http-nio-8080-exec-1] org.hibernate.SQL                        : 
+    insert 
+    into
+        patients
+        (age, name) 
+    values
+        (?, ?)
+2026-07-17T15:07:49.418+07:00 TRACE 28544 --- [patient_systems] [http-nio-8080-exec-1] org.hibernate.orm.jdbc.bind              : binding parameter (1:INTEGER) <- [130]
+2026-07-17T15:07:49.418+07:00 TRACE 28544 --- [patient_systems] [http-nio-8080-exec-1] org.hibernate.orm.jdbc.bind              : binding parameter (2:VARCHAR) <- [Tran Thi B]
+2026-07-17T15:08:26.123+07:00 DEBUG 28544 --- [patient_systems] [http-nio-8080-exec-2] org.hibernate.SQL                        : 
+    select
+        p1_0.id,
+        p1_0.age,
+        p1_0.name 
+    from
+        patients p1_0
+2026-07-17T15:09:58.222+07:00  INFO 28544 --- [patient_systems] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-07-17T15:09:58.226+07:00  INFO 28544 --- [patient_systems] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-07-17T15:09:58.229+07:00  INFO 28544 --- [patient_systems] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-07-17T15:09:58.232+07:00  INFO 28544 --- [patient_systems] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-07-17T15:09:58.235+07:00  INFO 28544 --- [patient_systems] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
